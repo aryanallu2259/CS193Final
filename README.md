@@ -70,4 +70,4 @@ It opens at http://localhost:8501. With no data available yet it displays "No pu
 - [ ] Share results on social media
 
 ## Demo:
-Video Walkthrough: 
+Video Walkthrough: https://youtu.be/9IfoDGJTXrY 
